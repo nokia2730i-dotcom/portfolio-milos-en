@@ -20,7 +20,8 @@ const videos = [
     desc: 'A vertical UGC-style ad for footwear, made for Reels and Stories.',
   },
   {
-    id: '1iVEsNLQykvZzPptn4tKFlyIDVtMi5zGR',
+    file: '/kancelarko-en.mp4',
+    poster: '/kancelarko-en.jpg',
     title: 'AI character ad — software',
     desc: 'An AI character moves from piles of paper to a digital office: e-invoices, e-delivery notes and an e-archive.',
   },
@@ -38,20 +39,32 @@ export default function VideoWork() {
         <div className="grid-3col" style={{ marginTop: 32, marginBottom: 32 }}>
           {videos.map((v, i) => (
             <motion.div
-              key={v.id}
+              key={v.title}
               {...A}
               transition={{ duration: 0.4, delay: i * 0.08 }}
               style={{ minWidth: 0 }}
             >
               <div className="card" style={{ padding: 12, height: '100%' }}>
-                <iframe
-                  className="video-frame"
-                  src={`https://drive.google.com/file/d/${v.id}/preview`}
-                  title={v.title}
-                  loading="lazy"
-                  allow="autoplay; fullscreen"
-                  allowFullScreen
-                />
+                {v.file ? (
+                  <video
+                    className="video-frame"
+                    src={v.file}
+                    poster={v.poster}
+                    title={v.title}
+                    controls
+                    playsInline
+                    preload="none"
+                  />
+                ) : (
+                  <iframe
+                    className="video-frame"
+                    src={`https://drive.google.com/file/d/${v.id}/preview`}
+                    title={v.title}
+                    loading="lazy"
+                    allow="autoplay; fullscreen"
+                    allowFullScreen
+                  />
+                )}
                 <h3
                   style={{
                     fontFamily: 'var(--font-display), Cinzel, serif',

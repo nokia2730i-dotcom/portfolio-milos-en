@@ -43,7 +43,8 @@ at in that screenshot. Serbian version uses `76.705` / `98,7%`; English uses
 ## Sections (in order)
 1. Cover — hero with headline, pills, stats, social links
 2. VideoWork — "Video Work": 3 vertical (9:16) Drive videos, all portfolio
-   concepts, then a button to the Drive folder
+   concepts, then a button to the Drive folder. The software ad is the English
+   cut, self-hosted as `public/kancelarko-en.mp4` (`<video>`, not a Drive iframe)
 3. About — who I am, mindset cards, focus area
 4. Services — "What I bring to a team": 6 rows mapped to what the role asks for
 5. Reels — short-form video method: funnel + 2 stats + format pills
