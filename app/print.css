@@ -44,6 +44,11 @@
     display: none !important;
   }
 
+  /* ── Video players don't print; titles and link stay ──── */
+  .video-frame {
+    display: none !important;
+  }
+
   /* ── Each <section> → new A4 page ────────────────────── */
   section {
     page-break-after: always !important;

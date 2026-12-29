@@ -42,17 +42,19 @@ at in that screenshot. Serbian version uses `76.705` / `98,7%`; English uses
 
 ## Sections (in order)
 1. Cover — hero with headline, pills, stats, social links
-2. About — who I am, mindset cards, focus area
-3. Services — "What I bring to a team": 6 rows mapped to what the role asks for
-4. Reels — short-form video method: funnel + 2 stats + format pills
-5. Work — "Selected projects": 3 featured dark cards, 3 standard 2-col cards,
+2. VideoWork — "Video Work": 3 vertical (9:16) Drive videos, all portfolio
+   concepts, then a button to the Drive folder
+3. About — who I am, mindset cards, focus area
+4. Services — "What I bring to a team": 6 rows mapped to what the role asks for
+5. Reels — short-form video method: funnel + 2 stats + format pills
+6. Work — "Selected projects": 3 featured dark cards, 3 standard 2-col cards,
    then a `Bonus: tools I built for hospitality` subheading and 2 more featured cards
-6. Canva — expertise section, 2x2 cards only (skill-bar percentages removed —
+7. Canva — expertise section, 2x2 cards only (skill-bar percentages removed —
    unverifiable)
-7. AI — AI workflow tools list
-8. Process — "How I work with content": 5-step loop, no deadlines
-9. Reviews — 1 hero dark quote + 1 full-width card (no stat row)
-10. Contact — 5 contact cards + dark mailto CTA
+8. AI — AI workflow tools list
+9. Process — "How I work with content": 5-step loop, no deadlines
+10. Reviews — 1 hero dark quote + 1 full-width card (no stat row)
+11. Contact — 5 contact cards + dark mailto CTA
 
 Reels sits before Work on purpose: method first, then proof.
 
