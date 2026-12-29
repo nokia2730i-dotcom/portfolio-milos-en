@@ -303,27 +303,32 @@ export default function Work() {
         {/* Standard 2-col grid */}
         <div className="grid-2col">
           {standard.map((p, i) => (
-            <motion.a
+            <motion.div
               key={p.title}
-              href={p.url}
-              target="_blank"
-              rel="noopener noreferrer"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.08 }}
               style={{
+                position: 'relative',
                 display: 'block',
                 background: 'var(--paper)',
                 border: '1px solid var(--paper-3)',
                 borderRadius: 4,
                 overflow: 'hidden',
-                textDecoration: 'none',
-                cursor: 'pointer',
                 transition: 'border-color 0.2s',
               }}
               whileHover={{ borderColor: '#c0392b' }}
             >
+              {/* Stretched link: makes the whole card clickable without nesting
+                  the blog links inside another <a> (invalid HTML, breaks hydration) */}
+              <a
+                href={p.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={p.title}
+                style={{ position: 'absolute', inset: 0, borderRadius: 4, outlineOffset: -3 }}
+              />
               {/* Color accent strip */}
               <div style={{ background: p.bg, height: 5 }} />
               <div style={{ padding: 24 }}>
@@ -362,8 +367,9 @@ export default function Work() {
                         href={b.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        onClick={(e) => e.stopPropagation()}
                         style={{
+                          position: 'relative',
+                          zIndex: 1,
                           display: 'block',
                           fontSize: 11,
                           color: 'var(--red)',
@@ -389,7 +395,7 @@ export default function Work() {
                   {p.kpi}
                 </p>
               </div>
-            </motion.a>
+            </motion.div>
           ))}
         </div>
 
