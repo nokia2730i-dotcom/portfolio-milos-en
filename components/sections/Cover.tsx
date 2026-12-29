@@ -76,7 +76,7 @@ export default function Cover() {
             }}
           >
             {[
-              ['76K', 'Views on one post'],
+              ['76,705', 'Views on one post'],
               ['660', 'New followers from one post'],
               ['20+', 'Years working with people'],
             ].map(([num, lbl]) => (
